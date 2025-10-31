@@ -11,3 +11,6 @@
 2. When prompted to select a card, input an integer in the range [0, 15] and click "OK"
 3. Try match cards with the same value by flipping them consecutively
 4. The game ends when all card pairs have been matched
+
+
+<video src="assets/video.mp4" width="640" height="480" controls></video>
